@@ -39,7 +39,7 @@ GREEN_API_INSTANCE = os.getenv("GREEN_API_INSTANCE_ID")
 GREEN_API_TOKEN = os.getenv("GREEN_API_TOKEN")
 GREEN_API_BASE = os.getenv("GREEN_API_BASE", "https://7107.api.greenapi.com")
 GROUP_ID = os.getenv("WHATSAPP_GROUP_ID")
-ALERTA_ADMIN = os.getenv("ALERTA_ADMIN", "50240112911")
+ALERTA_ADMIN = os.getenv("ALERTA_ADMIN", "50247802563")
 RSS_URL = os.getenv("RSS_URL", "https://www.lared1061.com/feed")
 
 DATA_DIR = Path(os.getenv("DATA_DIR", "/data"))
